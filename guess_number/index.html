@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Fucking Number !!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="headingLine">Guess the Number !</h1>
+    <div id="instructions">
+        <h2 id="InstructionsHeading">Instructions</h2>
+        <li class="instructionsList">You need to guess the number between 1 and 100</li>
+        <li class="instructionsList">You got 5 chances to guess the number</li>
+        <li class="instructionsList">Each time you lose a guess you lose a life</li>
+    </div>
+    <div id="initialBtn">
+        <button type="button" id="startBtn" class="allBtn">Start</button>
+        <button type="button" id="restartBtn" class="allBtn">Restart</button>
+    </div>
+    <div id="userInput">
+        <br>
+        <label>Total Lifes</label>
+        <br>
+        <p id="totalLifes"></p>
+    </div>
+
+    <div id="userInput">
+        <br>
+        <label for="yourGuess">What you Guess ?</label>
+        <br>
+        <br>
+        <input id="yourGuess" type="number">
+    </div>
+    <br>
+    <div id="initialBtn">
+        <button type="button" id="submitBtn" class="allBtn">Submit</button>
+    </div>
+    <p id="outputMessage"></p>
+    <script src="index.js"></script>
+</body>
+
+</html>

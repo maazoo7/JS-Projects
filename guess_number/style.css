@@ -1,0 +1,47 @@
+body{
+    font-family: fantasy;
+    font-weight: normal;
+}
+#headingLine{
+    display: block;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: rgb(141, 44, 44);
+    color: white;
+}
+
+#instructions{
+    display: block;
+}
+
+#InstructionsHeading{
+    display: block;
+    text-align: center;
+    border-bottom: 2px solid salmon;
+}
+
+.instructionsList{
+    text-align: center;
+}
+
+#initialBtn{
+    margin-top: 20px;
+    display: block;
+    text-align: center;
+}
+
+.allBtn{
+    padding: 10px 100px;
+}
+
+
+#userInput{
+    display: block;
+    text-align: center;
+}
+
+#outputMessage{
+    display: block;
+    text-align: center;
+}
